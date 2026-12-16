@@ -1,11 +1,11 @@
 # Amazon Sales SQL & Data Analysis Project
 
-## 📌 Project Overview
+##  Project Overview
 This project performs relational database analysis on a cleaned dataset of Amazon products (`cleaned_amazon_sales.csv`). Using SQLite, the goal is to evaluate product sales performance, category pricing structures, customer ratings, and discount strategies through structured SQL queries.
 
 ---
 
-## 📊 Dataset Summary
+##  Dataset Summary
 * **Total Records:** 1,465 products
 * **Total Attributes:** 22 columns (including original raw strings and cleaned numerical values)
 * **Main Product Categories (9 total):**
